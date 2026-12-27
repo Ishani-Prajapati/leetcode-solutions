@@ -71,6 +71,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
 |  |
@@ -153,6 +154,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3871-count-commas-in-range-ii](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -437,6 +439,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
