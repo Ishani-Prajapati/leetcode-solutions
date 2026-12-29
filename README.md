@@ -69,6 +69,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -412,6 +413,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Brainteaser
 |  |
 | ------- |
@@ -445,6 +447,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
