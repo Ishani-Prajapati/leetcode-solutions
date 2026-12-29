@@ -196,6 +196,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2295-replace-elements-in-an-array](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -384,6 +385,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3310-remove-methods-from-project) |
@@ -397,6 +399,7 @@
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2097-valid-arrangement-of-pairs](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3310-remove-methods-from-project](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3310-remove-methods-from-project) |
@@ -544,4 +547,16 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/SecuredByIshani/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
